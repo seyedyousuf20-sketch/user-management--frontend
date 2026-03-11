@@ -1,0 +1,52 @@
+body{
+font-family: Arial;
+background: linear-gradient(120deg,#74ebd5,#9face6);
+text-align:center;
+}
+
+h1{
+color:white;
+}
+
+.form-box{
+background:white;
+padding:20px;
+width:300px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+width:90%;
+padding:8px;
+margin:5px;
+}
+
+button{
+padding:10px 15px;
+border:none;
+background:#4CAF50;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#45a049;
+}
+
+table{
+width:80%;
+margin:auto;
+background:white;
+}
+
+th{
+background:#333;
+color:white;
+}
+
+td{
+padding:10px;
+}

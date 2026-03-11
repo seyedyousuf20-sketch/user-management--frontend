@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>User Management System</h1>
+
+<div class="form-box">
+
+<input type="hidden" id="id">
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<input type="number" id="age" placeholder="Enter Age">
+
+<br><br>
+
+<button onclick="addUser()">Add User</button>
+<button onclick="updateUser()">Update User</button>
+
+</div>
+
+<h2>User List</h2>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Age</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
